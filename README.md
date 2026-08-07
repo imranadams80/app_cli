@@ -1,4 +1,4 @@
-# Task CLI — Application de gestion de tâches en Dart
+# App_CLI — Application de gestion de tâches en Dart
 
 Une application en ligne de commande (CLI) complète développée en Dart pur, permettant de gérer des tâches avec persistance JSON et tests unitaires.
 
@@ -74,7 +74,7 @@ dart test
 
 📁 Structure du Projet
 Plaintext
-task_cli/
+app_cli/
 ├── bin/
 │   └── main.dart                   # Point d'entrée CLI
 ├── lib/
